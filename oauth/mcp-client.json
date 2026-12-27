@@ -1,0 +1,14 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/metodicamenteoficial/dsh-elevenlabs-mcp-client@main/oauth/mcp-client.json",
+  "client_name": "DeepSeek Harness",
+  "client_uri": "https://github.com/deepseek-ai/deepseek-harness",
+  "redirect_uris": [
+    "http://127.0.0.1:56111/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
+    "http://127.0.0.1:55883/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5"
+  ],
+  "application_type": "native",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows speech_history_read user_read"
+}
